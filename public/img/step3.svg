@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" fill="none">
+  <!-- Report card -->
+  <rect x="30" y="10" width="140" height="120" rx="4" fill="#fff" stroke="#D0D5DD" stroke-width="1.5"/>
+  <!-- Header -->
+  <rect x="30" y="10" width="140" height="28" rx="4" fill="#F8F9FA"/>
+  <text x="44" y="28" font-size="9" fill="#344054" font-family="sans-serif" font-weight="bold">診断レポート</text>
+  <!-- Score circle -->
+  <g transform="translate(140,28)">
+    <circle r="14" fill="#FEF2F2" stroke="#EF4444" stroke-width="2"/>
+    <text y="4" font-size="12" fill="#EF4444" font-family="sans-serif" font-weight="900" text-anchor="middle">72</text>
+  </g>
+  <!-- Score bars -->
+  <g transform="translate(42, 48)" font-size="7" font-family="sans-serif">
+    <text y="8" fill="#344054">運営実績</text>
+    <rect x="48" y="2" width="80" height="6" rx="1" fill="#E5E7EB"/>
+    <rect x="48" y="2" width="16" height="6" rx="1" fill="#EF4444"/>
+    <text y="22" fill="#344054">法的表記</text>
+    <rect x="48" y="16" width="80" height="6" rx="1" fill="#E5E7EB"/>
+    <rect x="48" y="16" width="12" height="6" rx="1" fill="#EF4444"/>
+    <text y="36" fill="#344054">技術安全性</text>
+    <rect x="48" y="30" width="80" height="6" rx="1" fill="#E5E7EB"/>
+    <rect x="48" y="30" width="40" height="6" rx="1" fill="#F59E0B"/>
+    <text y="50" fill="#344054">外部評判</text>
+    <rect x="48" y="44" width="80" height="6" rx="1" fill="#E5E7EB"/>
+    <rect x="48" y="44" width="20" height="6" rx="1" fill="#EF4444"/>
+    <text y="64" fill="#344054">利用者の声</text>
+    <rect x="48" y="58" width="80" height="6" rx="1" fill="#E5E7EB"/>
+    <rect x="48" y="58" width="32" height="6" rx="1" fill="#F59E0B"/>
+  </g>
+  <!-- Checkmark items -->
+  <g transform="translate(42, 118)" font-size="7" font-family="sans-serif">
+    <circle r="3" cx="3" cy="-2" fill="#EF4444"/>
+    <text x="10" y="1" fill="#344054">ドメイン取得30日未満</text>
+  </g>
+</svg>

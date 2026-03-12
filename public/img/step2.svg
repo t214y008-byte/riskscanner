@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" fill="none">
+  <!-- Processing visualization -->
+  <g transform="translate(100,70)">
+    <circle r="45" fill="#1579C0" opacity="0.05"/>
+    <circle r="32" fill="#1579C0" opacity="0.08"/>
+    <!-- Shield -->
+    <path d="M0-20 C10-20 16-14 16-4 L16 8 C16 15 9 20 0 24 C-9 20 -16 15 -16 8 L-16-4 C-16-14 -10-20 0-20Z" fill="#1579C0" opacity="0.15" stroke="#1579C0" stroke-width="1.5"/>
+    <!-- Scanning lines -->
+    <line x1="-12" y1="-8" x2="12" y2="-8" stroke="#1579C0" stroke-width="1" opacity="0.4"/>
+    <line x1="-12" y1="0" x2="12" y2="0" stroke="#1579C0" stroke-width="1.5" opacity="0.8"/>
+    <line x1="-12" y1="8" x2="12" y2="8" stroke="#1579C0" stroke-width="1" opacity="0.4"/>
+  </g>
+  <!-- Data sources -->
+  <g font-size="7" fill="#344054" font-family="sans-serif">
+    <rect x="12" y="16" width="40" height="14" rx="2" fill="#F2F4F7" stroke="#D0D5DD" stroke-width="0.5"/>
+    <text x="32" y="26" text-anchor="middle">RDAP</text>
+    <rect x="148" y="16" width="40" height="14" rx="2" fill="#F2F4F7" stroke="#D0D5DD" stroke-width="0.5"/>
+    <text x="168" y="26" text-anchor="middle">SSL</text>
+    <rect x="12" y="60" width="40" height="14" rx="2" fill="#F2F4F7" stroke="#D0D5DD" stroke-width="0.5"/>
+    <text x="32" y="70" text-anchor="middle">特商法</text>
+    <rect x="148" y="60" width="40" height="14" rx="2" fill="#F2F4F7" stroke="#D0D5DD" stroke-width="0.5"/>
+    <text x="168" y="70" text-anchor="middle">AI分析</text>
+    <rect x="12" y="106" width="40" height="14" rx="2" fill="#F2F4F7" stroke="#D0D5DD" stroke-width="0.5"/>
+    <text x="32" y="116" text-anchor="middle">サーバー</text>
+    <rect x="148" y="106" width="40" height="14" rx="2" fill="#F2F4F7" stroke="#D0D5DD" stroke-width="0.5"/>
+    <text x="168" y="116" text-anchor="middle">レビュー</text>
+  </g>
+  <!-- Connecting lines -->
+  <line x1="52" y1="23" x2="68" y2="50" stroke="#D0D5DD" stroke-width="0.8"/>
+  <line x1="148" y1="23" x2="132" y2="50" stroke="#D0D5DD" stroke-width="0.8"/>
+  <line x1="52" y1="67" x2="68" y2="67" stroke="#D0D5DD" stroke-width="0.8"/>
+  <line x1="148" y1="67" x2="132" y2="67" stroke="#D0D5DD" stroke-width="0.8"/>
+  <line x1="52" y1="113" x2="68" y2="90" stroke="#D0D5DD" stroke-width="0.8"/>
+  <line x1="148" y1="113" x2="132" y2="90" stroke="#D0D5DD" stroke-width="0.8"/>
+</svg>

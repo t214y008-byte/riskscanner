@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" fill="none">
+  <!-- Browser window -->
+  <rect x="40" y="30" width="400" height="260" rx="8" fill="#fff" stroke="#D0D5DD" stroke-width="1.5"/>
+  <rect x="40" y="30" width="400" height="36" rx="8" fill="#F2F4F7"/>
+  <rect x="40" y="58" width="400" height="8" fill="#F2F4F7"/>
+  <circle cx="62" cy="48" r="6" fill="#EF4444" opacity="0.7"/>
+  <circle cx="80" cy="48" r="6" fill="#F59E0B" opacity="0.7"/>
+  <circle cx="98" cy="48" r="6" fill="#22C55E" opacity="0.7"/>
+  <!-- URL bar -->
+  <rect x="120" y="40" width="240" height="16" rx="4" fill="#fff" stroke="#D0D5DD"/>
+  <text x="140" y="52" font-size="9" fill="#667085" font-family="sans-serif">https://example-shop.com</text>
+  <!-- Shield scanning animation -->
+  <g transform="translate(240,170)">
+    <circle r="60" fill="#1579C0" opacity="0.06"/>
+    <circle r="42" fill="#1579C0" opacity="0.1"/>
+    <path d="M0-28 C15-28 24-20 24-6 L24 12 C24 22 14 30 0 36 C-14 30 -24 22 -24 12 L-24-6 C-24-20 -15-28 0-28Z" fill="#1579C0" opacity="0.85"/>
+    <path d="M-8 2 L-3 8 L10-6" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+  <!-- Score bars -->
+  <g transform="translate(60, 90)">
+    <rect width="120" height="10" rx="2" fill="#E5E7EB"/>
+    <rect width="96" height="10" rx="2" fill="#1579C0"/>
+    <text x="126" y="9" font-size="10" fill="#344054" font-family="sans-serif" font-weight="bold">4.2</text>
+    <rect y="18" width="120" height="10" rx="2" fill="#E5E7EB"/>
+    <rect y="18" width="84" height="10" rx="2" fill="#1579C0"/>
+    <text x="126" y="27" font-size="10" fill="#344054" font-family="sans-serif" font-weight="bold">3.8</text>
+    <rect y="36" width="120" height="10" rx="2" fill="#E5E7EB"/>
+    <rect y="36" width="108" height="10" rx="2" fill="#22C55E"/>
+    <text x="126" y="45" font-size="10" fill="#344054" font-family="sans-serif" font-weight="bold">4.5</text>
+    <rect y="54" width="120" height="10" rx="2" fill="#E5E7EB"/>
+    <rect y="54" width="36" height="10" rx="2" fill="#EF4444"/>
+    <text x="126" y="63" font-size="10" fill="#344054" font-family="sans-serif" font-weight="bold">1.2</text>
+    <rect y="72" width="120" height="10" rx="2" fill="#E5E7EB"/>
+    <rect y="72" width="72" height="10" rx="2" fill="#F59E0B"/>
+    <text x="126" y="81" font-size="10" fill="#344054" font-family="sans-serif" font-weight="bold">3.0</text>
+  </g>
+  <!-- Risk score -->
+  <g transform="translate(310, 90)">
+    <text x="50" y="20" font-size="11" fill="#667085" font-family="sans-serif" text-anchor="middle">リスクスコア</text>
+    <text x="50" y="65" font-size="44" fill="#EF4444" font-family="sans-serif" font-weight="900" text-anchor="middle">72</text>
+    <text x="50" y="82" font-size="11" fill="#667085" font-family="sans-serif" text-anchor="middle">/ 100</text>
+    <rect x="10" y="95" width="80" height="20" rx="4" fill="#FEF2F2"/>
+    <text x="50" y="109" font-size="11" fill="#EF4444" font-family="sans-serif" font-weight="bold" text-anchor="middle">高リスク</text>
+  </g>
+  <!-- Data items -->
+  <g transform="translate(60, 210)">
+    <circle r="4" cx="4" cy="6" fill="#EF4444"/>
+    <text x="14" y="10" font-size="10" fill="#344054" font-family="sans-serif">ドメイン取得30日未満</text>
+    <circle r="4" cx="4" cy="24" fill="#EF4444"/>
+    <text x="14" y="28" font-size="10" fill="#344054" font-family="sans-serif">特商法の記載なし</text>
+    <circle r="4" cx="4" cy="42" fill="#F59E0B"/>
+    <text x="14" y="46" font-size="10" fill="#344054" font-family="sans-serif">サーバー海外（米国）</text>
+  </g>
+  <g transform="translate(300, 210)">
+    <circle r="4" cx="4" cy="6" fill="#22C55E"/>
+    <text x="14" y="10" font-size="10" fill="#344054" font-family="sans-serif">SSL証明書あり</text>
+    <circle r="4" cx="4" cy="24" fill="#EF4444"/>
+    <text x="14" y="28" font-size="10" fill="#344054" font-family="sans-serif">AI検索: 被害報告あり</text>
+  </g>
+</svg>
